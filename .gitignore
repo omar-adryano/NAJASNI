@@ -1,0 +1,32 @@
+# Local virtual environment and Python caches
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Packaging output (Phase 1 intentionally does not ship an EXE)
+build/
+dist/
+*.spec
+
+# Runtime artifacts
+*.tmp
+config/*.corrupt.json
+config/*.log
+tests/_artifacts/
+.pytest_cache/
+
+# Secrets and local environment
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+secrets/
+credentials/
+
+# Temporary debugging files
+_tmp_*
+
+# Local user settings
+config/settings.json

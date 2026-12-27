@@ -1,0 +1,1199 @@
+{
+  "version": 2,
+  "categories": {
+    "tea_food": {
+      "enabled": true
+    },
+    "relax_break": {
+      "enabled": true
+    },
+    "music_mood": {
+      "enabled": true
+    },
+    "sarcasm_profanity": {
+      "enabled": true
+    },
+    "absurd": {
+      "enabled": true
+    },
+    "royal": {
+      "enabled": true
+    },
+    "questions": {
+      "enabled": true
+    },
+    "nonsense": {
+      "enabled": true
+    },
+    "adult": {
+      "enabled": false
+    },
+    "night_sleep": {
+      "enabled": true
+    }
+  },
+  "messages": [
+    {
+      "id": "tea_001",
+      "text": "قم اعمل شاي يا ملك.",
+      "category": "tea_food",
+      "enabled": true,
+      "sound_id": null
+    },
+    {
+      "id": "tea_002",
+      "text": "ما تقوم تعملنا اتنين شاي؟",
+      "category": "tea_food",
+      "enabled": true,
+      "sound_id": null
+    },
+    {
+      "id": "tea_003",
+      "text": "قوم اشربلك حاجة بدل ما أنت ناشف كده.",
+      "category": "tea_food",
+      "enabled": true,
+      "sound_id": null
+    },
+    {
+      "id": "tea_004",
+      "text": "الشاي مش هيعمل نفسه يا ابن اللذينة.",
+      "category": "tea_food",
+      "enabled": true,
+      "sound_id": null
+    },
+    {
+      "id": "tea_005",
+      "text": "قوم كل أي حاجة بدل القعدة دي.",
+      "category": "tea_food",
+      "enabled": true,
+      "sound_id": null
+    },
+    {
+      "id": "tea_006",
+      "text": "يا عم أنت لسه صاحي من غير فطار؟ قوم كل حاجة.",
+      "category": "tea_food",
+      "enabled": true,
+      "sound_id": null
+    },
+    {
+      "id": "tea_007",
+      "text": "الطبق اللي جنبك ده فاضي من امتى؟",
+      "category": "tea_food",
+      "enabled": true,
+      "sound_id": null
+    },
+    {
+      "id": "tea_008",
+      "text": "قوم اعمل كوباية نسكافيه وارجع انتصر على الدنيا.",
+      "category": "tea_food",
+      "enabled": true,
+      "sound_id": null
+    },
+    {
+      "id": "tea_009",
+      "text": "البسكوتة اللي في الدرج مش هتاكل نفسها.",
+      "category": "tea_food",
+      "enabled": true,
+      "sound_id": null
+    },
+    {
+      "id": "tea_010",
+      "text": "ما تعملش نفسك مش جعان، بطني سامعاها بتزأر.",
+      "category": "tea_food",
+      "enabled": true,
+      "sound_id": null
+    },
+    {
+      "id": "tea_011",
+      "text": "قوم سخّن الأكل ده، مش هيفيدك بارد.",
+      "category": "tea_food",
+      "enabled": true,
+      "sound_id": null
+    },
+    {
+      "id": "tea_012",
+      "text": "أنت بقالك ساعة بتقول آخر لقمة، خلص بقى.",
+      "category": "tea_food",
+      "enabled": true,
+      "sound_id": null
+    },
+    {
+      "id": "tea_013",
+      "text": "سيبك من الأكل القديم اللي في التلاجة، قوم اعمل حاجة سخنة.",
+      "category": "tea_food",
+      "enabled": true,
+      "sound_id": null
+    },
+    {
+      "id": "tea_014",
+      "text": "عايز تغير مودك؟ حط لقمة في بقك الأول.",
+      "category": "tea_food",
+      "enabled": true,
+      "sound_id": null
+    },
+    {
+      "id": "tea_015",
+      "text": "الجوع مش هيخلص لوحده يا نجم، قوم دور في المطبخ.",
+      "category": "tea_food",
+      "enabled": true,
+      "sound_id": null
+    },
+    {
+      "id": "tea_016",
+      "text": "ما تقوم تعمل شاي وتفكر في حياتك شوية.",
+      "category": "tea_food",
+      "enabled": true,
+      "sound_id": null
+    },
+    {
+      "id": "tea_017",
+      "text": "قوم اعمل قهوة سادة وقولي إيه اللي مضايقك.",
+      "category": "tea_food",
+      "enabled": true,
+      "sound_id": null
+    },
+    {
+      "id": "relax_001",
+      "text": "قوم فك عن نفسك يا جدع.",
+      "category": "relax_break",
+      "enabled": true,
+      "sound_id": null
+    },
+    {
+      "id": "relax_002",
+      "text": "افتح تيك توك شوية، مش هتضيع الشركة يعني.",
+      "category": "relax_break",
+      "enabled": true,
+      "sound_id": null
+    },
+    {
+      "id": "relax_003",
+      "text": "يا عم سيب الكمبيوتر في حاله.",
+      "category": "relax_break",
+      "enabled": true,
+      "sound_id": null
+    },
+    {
+      "id": "relax_004",
+      "text": "أنت والكرسي بقيتوا كيان واحد.",
+      "category": "relax_break",
+      "enabled": true,
+      "sound_id": null
+    },
+    {
+      "id": "relax_005",
+      "text": "خدلك بريك يا حبيبي.",
+      "category": "relax_break",
+      "enabled": true,
+      "sound_id": null
+    },
+    {
+      "id": "relax_006",
+      "text": "قوم اتمشى في الشقة، الجدران وحشتك.",
+      "category": "relax_break",
+      "enabled": true,
+      "sound_id": null
+    },
+    {
+      "id": "relax_007",
+      "text": "بص من الشباك شوية، اتفرج على الناس اللي بتشتغل.",
+      "category": "relax_break",
+      "enabled": true,
+      "sound_id": null
+    },
+    {
+      "id": "relax_008",
+      "text": "قوم اتمدد على السرير خمس دقايق بس وهترجع تنام ساعتين.",
+      "category": "relax_break",
+      "enabled": true,
+      "sound_id": null
+    },
+    {
+      "id": "relax_009",
+      "text": "ابعد عن الشاشة، عينك بقالها شهرين بتشتغل من غير أجازة.",
+      "category": "relax_break",
+      "enabled": true,
+      "sound_id": null
+    },
+    {
+      "id": "relax_010",
+      "text": "قوم اغسل وشك بميّة باردة، يمكن تصحى.",
+      "category": "relax_break",
+      "enabled": true,
+      "sound_id": null
+    },
+    {
+      "id": "relax_011",
+      "text": "سيب الماوس، مالوش لازمة دلوقتي.",
+      "category": "relax_break",
+      "enabled": true,
+      "sound_id": null
+    },
+    {
+      "id": "relax_012",
+      "text": "قوم اتكلم مع حد في البيت بدل ما تتكلم مع البوت.",
+      "category": "relax_break",
+      "enabled": true,
+      "sound_id": null
+    },
+    {
+      "id": "relax_013",
+      "text": "بريك يا عم، الشغل مش هيطير.",
+      "category": "relax_break",
+      "enabled": true,
+      "sound_id": null
+    },
+    {
+      "id": "relax_014",
+      "text": "افتح باب البلكونة وخد نفس هوا، الجو مستنيك.",
+      "category": "relax_break",
+      "enabled": true,
+      "sound_id": null
+    },
+    {
+      "id": "relax_015",
+      "text": "مد إيديك فوق راسك، الاتنين، وقول آه كده.",
+      "category": "relax_break",
+      "enabled": true,
+      "sound_id": null
+    },
+    {
+      "id": "relax_016",
+      "text": "قوم اعمل حاجة مش بتعملها كل يوم، زي إنك تقعد من غير موبايل خمس دقايق.",
+      "category": "relax_break",
+      "enabled": true,
+      "sound_id": null
+    },
+    {
+      "id": "relax_017",
+      "text": "كفاية جلوس، قوم اتفسح في أوضة جنبك.",
+      "category": "relax_break",
+      "enabled": true,
+      "sound_id": null
+    },
+    {
+      "id": "mood_001",
+      "text": "شغل أغنية حلوة يا ملك.",
+      "category": "music_mood",
+      "enabled": true,
+      "sound_id": null
+    },
+    {
+      "id": "mood_002",
+      "text": "قوم اسمعلك مهرجان.",
+      "category": "music_mood",
+      "enabled": true,
+      "sound_id": null
+    },
+    {
+      "id": "mood_003",
+      "text": "حط سماعة وعيش الدور.",
+      "category": "music_mood",
+      "enabled": true,
+      "sound_id": null
+    },
+    {
+      "id": "mood_004",
+      "text": "اعمل لنفسك مود بدل الخرا ده.",
+      "category": "music_mood",
+      "enabled": true,
+      "sound_id": null
+    },
+    {
+      "id": "mood_005",
+      "text": "شغل حاجة تفرح، الأغاني الحزينة ليها وقت تاني.",
+      "category": "music_mood",
+      "enabled": true,
+      "sound_id": null
+    },
+    {
+      "id": "mood_006",
+      "text": "افتح قائمة الأغاني القديمة وهنسترجّع الذكريات.",
+      "category": "music_mood",
+      "enabled": true,
+      "sound_id": null
+    },
+    {
+      "id": "mood_007",
+      "text": "شغل حاجة تقوم ترقص عليها في الأوضة لوحدك.",
+      "category": "music_mood",
+      "enabled": true,
+      "sound_id": null
+    },
+    {
+      "id": "mood_008",
+      "text": "يا عم شغل عبد الحليم واهدى.",
+      "category": "music_mood",
+      "enabled": true,
+      "sound_id": null
+    },
+    {
+      "id": "mood_009",
+      "text": "غنّي مع الأغنية، ومتزعلش من الناس في الشارع.",
+      "category": "music_mood",
+      "enabled": true,
+      "sound_id": null
+    },
+    {
+      "id": "mood_010",
+      "text": "شغل تراك بيحمسك وابدأ اشتغل عليه.",
+      "category": "music_mood",
+      "enabled": true,
+      "sound_id": null
+    },
+    {
+      "id": "mood_011",
+      "text": "الزم أغنية واحدة وعيشها لآخرها.",
+      "category": "music_mood",
+      "enabled": true,
+      "sound_id": null
+    },
+    {
+      "id": "mood_012",
+      "text": "اعمل نفسك بطل فيلم شوية، وشغل الموسيقى المناسبة.",
+      "category": "music_mood",
+      "enabled": true,
+      "sound_id": null
+    },
+    {
+      "id": "mood_013",
+      "text": "مودك وحش؟ قوم غيّر الأغنية، مش كل حاجة في الدنيا خرا.",
+      "category": "music_mood",
+      "enabled": true,
+      "sound_id": null
+    },
+    {
+      "id": "mood_014",
+      "text": "شغل حاجة إنجليزية كنت بتحبها زمان، بتبقى حلوة الصبح.",
+      "category": "music_mood",
+      "enabled": true,
+      "sound_id": null
+    },
+    {
+      "id": "mood_015",
+      "text": "الأغنية اللي في دماغك دي تعبتنا، شغلها خلاص.",
+      "category": "music_mood",
+      "enabled": true,
+      "sound_id": null
+    },
+    {
+      "id": "mood_016",
+      "text": "افتح يوتيوب وشوف فيديو كليب قديم، صدقني هتتبسط.",
+      "category": "music_mood",
+      "enabled": true,
+      "sound_id": null
+    },
+    {
+      "id": "sarcasm_001",
+      "text": "أنت لسه قاعد يا ابن الكلب؟",
+      "category": "sarcasm_profanity",
+      "enabled": true,
+      "sound_id": null
+    },
+    {
+      "id": "sarcasm_002",
+      "text": "قوم اتحرك يا حمار.",
+      "category": "sarcasm_profanity",
+      "enabled": true,
+      "sound_id": null
+    },
+    {
+      "id": "sarcasm_003",
+      "text": "كسم القعدة اللي أنت فيها دي، قوم.",
+      "category": "sarcasm_profanity",
+      "enabled": true,
+      "sound_id": null
+    },
+    {
+      "id": "sarcasm_004",
+      "text": "يا عم أنت بتعمل إيه في حياتك؟",
+      "category": "sarcasm_profanity",
+      "enabled": true,
+      "sound_id": null
+    },
+    {
+      "id": "sarcasm_005",
+      "text": "الشاشة مش هتتجوزك.",
+      "category": "sarcasm_profanity",
+      "enabled": true,
+      "sound_id": null
+    },
+    {
+      "id": "sarcasm_006",
+      "text": "قوم يا زفت، الكرسي تعب منك.",
+      "category": "sarcasm_profanity",
+      "enabled": true,
+      "sound_id": null
+    },
+    {
+      "id": "sarcasm_007",
+      "text": "أنت بتشتغل ولا بتعمل نفسك بتشتغل؟",
+      "category": "sarcasm_profanity",
+      "enabled": true,
+      "sound_id": null
+    },
+    {
+      "id": "sarcasm_008",
+      "text": "يا خرا على الشغل ده، قوم اقعد على غيره.",
+      "category": "sarcasm_profanity",
+      "enabled": true,
+      "sound_id": null
+    },
+    {
+      "id": "sarcasm_009",
+      "text": "أنت فاكر نفسك بتنجز؟ بص على الشاشة تاني.",
+      "category": "sarcasm_profanity",
+      "enabled": true,
+      "sound_id": null
+    },
+    {
+      "id": "sarcasm_010",
+      "text": "ما تقوم يا ابن الشرموطة، اليوم خلص وأنت لسه بتفتح نفس التاب.",
+      "category": "sarcasm_profanity",
+      "enabled": true,
+      "sound_id": null
+    },
+    {
+      "id": "sarcasm_011",
+      "text": "بجد يا أخي، إنت أكبر مشروع فشل في الإنتاجية.",
+      "category": "sarcasm_profanity",
+      "enabled": true,
+      "sound_id": null
+    },
+    {
+      "id": "sarcasm_012",
+      "text": "قوم اتعدل يا قلبة، ضهرك هيشتكي عليك.",
+      "category": "sarcasm_profanity",
+      "enabled": true,
+      "sound_id": null
+    },
+    {
+      "id": "sarcasm_013",
+      "text": "ما تشوفلك حاجة مفيدة تعملها بدل القرف ده.",
+      "category": "sarcasm_profanity",
+      "enabled": true,
+      "sound_id": null
+    },
+    {
+      "id": "sarcasm_014",
+      "text": "أنت لسه بتقول آخر فيديو؟ آخر فيديو اللي قبله كان أهوه.",
+      "category": "sarcasm_profanity",
+      "enabled": true,
+      "sound_id": null
+    },
+    {
+      "id": "sarcasm_015",
+      "text": "يا عم والله لو فتحت تاب جديد هكسر الشاشة في دماغك.",
+      "category": "sarcasm_profanity",
+      "enabled": true,
+      "sound_id": null
+    },
+    {
+      "id": "sarcasm_016",
+      "text": "كفاية تبرير، قوم اشتغل يا حبيبي.",
+      "category": "sarcasm_profanity",
+      "enabled": true,
+      "sound_id": null
+    },
+    {
+      "id": "sarcasm_017",
+      "text": "شكل الشغل ماشي معاك زي الطرنبيطة في الحديدة، قوم افصل.",
+      "category": "sarcasm_profanity",
+      "enabled": true,
+      "sound_id": null
+    },
+    {
+      "id": "sarcasm_018",
+      "text": "أنت عارف إن اللي بتعمله ده ملوش أي لازمة، صح؟ طيب قوم.",
+      "category": "sarcasm_profanity",
+      "enabled": true,
+      "sound_id": null
+    },
+    {
+      "id": "absurd_001",
+      "text": "ما تقوم تضرب عشرة يا ملك؟",
+      "category": "absurd",
+      "enabled": true,
+      "sound_id": null
+    },
+    {
+      "id": "absurd_002",
+      "text": "تعرف إيلون ماسك؟ خليه ينيكك.",
+      "category": "absurd",
+      "enabled": true,
+      "sound_id": null
+    },
+    {
+      "id": "absurd_003",
+      "text": "افتح جوجل وشوف أنت لسه عايش ولا لأ.",
+      "category": "absurd",
+      "enabled": true,
+      "sound_id": null
+    },
+    {
+      "id": "absurd_004",
+      "text": "قوم اعمل حاجة ملهاش أي لازمة.",
+      "category": "absurd",
+      "enabled": true,
+      "sound_id": null
+    },
+    {
+      "id": "absurd_005",
+      "text": "الكمبيوتر زهق منك وعايز يشتغل لوحده.",
+      "category": "absurd",
+      "enabled": true,
+      "sound_id": null
+    },
+    {
+      "id": "absurd_006",
+      "text": "قوم اقلب جيوبك وشوف إيه اللي نسيتَه من سنة.",
+      "category": "absurd",
+      "enabled": true,
+      "sound_id": null
+    },
+    {
+      "id": "absurd_007",
+      "text": "اكتب رسالة لمديرك وقوله أنا تعبت منك، وبعدين امسحها.",
+      "category": "absurd",
+      "enabled": true,
+      "sound_id": null
+    },
+    {
+      "id": "absurd_008",
+      "text": "قوم امشي من هنا لآخر أوضة وقول في سرك إنك بطل.",
+      "category": "absurd",
+      "enabled": true,
+      "sound_id": null
+    },
+    {
+      "id": "absurd_009",
+      "text": "افتح الثلاجة وبص جواها خمس دقايق، يمكن تلاقي إجابة لأسئلة حياتك.",
+      "category": "absurd",
+      "enabled": true,
+      "sound_id": null
+    },
+    {
+      "id": "absurd_010",
+      "text": "قوم انده على القطة وقولها إنك آسف.",
+      "category": "absurd",
+      "enabled": true,
+      "sound_id": null
+    },
+    {
+      "id": "absurd_011",
+      "text": "جرب تقعد على الكرسي بالعكس، يمكن يفتحلك مخك.",
+      "category": "absurd",
+      "enabled": true,
+      "sound_id": null
+    },
+    {
+      "id": "absurd_012",
+      "text": "ابعت رسالة لصاحبك القديم وقوله وحشتني، وبعدين اقفل الموبايل.",
+      "category": "absurd",
+      "enabled": true,
+      "sound_id": null
+    },
+    {
+      "id": "absurd_013",
+      "text": "قوم حط ميّة في كوباية واتفرج عليها كأنك مكتشف حاجة.",
+      "category": "absurd",
+      "enabled": true,
+      "sound_id": null
+    },
+    {
+      "id": "absurd_014",
+      "text": "دوّر على «ليه الحمامة بتقف على سلك الكهربا» واقرأ لحد الآخر.",
+      "category": "absurd",
+      "enabled": true,
+      "sound_id": null
+    },
+    {
+      "id": "absurd_015",
+      "text": "قوم غيّر مكان الكرسي، التغيير الحقيقي بيبدأ من هنا.",
+      "category": "absurd",
+      "enabled": true,
+      "sound_id": null
+    },
+    {
+      "id": "absurd_016",
+      "text": "قوم اضحك على نفسك في المراية، الناس مبتعملش كده كتير.",
+      "category": "absurd",
+      "enabled": true,
+      "sound_id": null
+    },
+    {
+      "id": "absurd_017",
+      "text": "اكتب على ورقة «أنا هقوم حالًا» وعلّقها على الشاشة وقوم فعلاً.",
+      "category": "absurd",
+      "enabled": true,
+      "sound_id": null
+    },
+    {
+      "id": "royal_001",
+      "text": "يا ملك، قوم شوف الشعب عايز إيه.",
+      "category": "royal",
+      "enabled": true,
+      "sound_id": null
+    },
+    {
+      "id": "royal_002",
+      "text": "صدر قرار جمهوري بإيقاف الشغل.",
+      "category": "royal",
+      "enabled": true,
+      "sound_id": null
+    },
+    {
+      "id": "royal_003",
+      "text": "فخامة حضرتك محتاجة بريك.",
+      "category": "royal",
+      "enabled": true,
+      "sound_id": null
+    },
+    {
+      "id": "royal_004",
+      "text": "الشعب مستنيك تقوم من على الكرسي.",
+      "category": "royal",
+      "enabled": true,
+      "sound_id": null
+    },
+    {
+      "id": "royal_005",
+      "text": "مرسوم ملكي: الراحة إجباري النهارده.",
+      "category": "royal",
+      "enabled": true,
+      "sound_id": null
+    },
+    {
+      "id": "royal_006",
+      "text": "يا صاحب الجلالة، الشاي بتاعك برد.",
+      "category": "royal",
+      "enabled": true,
+      "sound_id": null
+    },
+    {
+      "id": "royal_007",
+      "text": "رئيس الوزراء اتصل، بيقول البلد مش هتقوم بيك وأنت قاعد.",
+      "category": "royal",
+      "enabled": true,
+      "sound_id": null
+    },
+    {
+      "id": "royal_008",
+      "text": "الحرس الملكي جه يقيلك من الكرسي.",
+      "category": "royal",
+      "enabled": true,
+      "sound_id": null
+    },
+    {
+      "id": "royal_009",
+      "text": "مجلس الأمن القومي اجتمع وقرر إنك محتاج تقوم.",
+      "category": "royal",
+      "enabled": true,
+      "sound_id": null
+    },
+    {
+      "id": "royal_010",
+      "text": "يا فندم، الوفد الأجنبي وصل وأنت لسه على البيجاما.",
+      "category": "royal",
+      "enabled": true,
+      "sound_id": null
+    },
+    {
+      "id": "royal_011",
+      "text": "أوامر عليا: قوم اشرب حاجة وارجع يا نجم.",
+      "category": "royal",
+      "enabled": true,
+      "sound_id": null
+    },
+    {
+      "id": "royal_012",
+      "text": "يا ملك زمانك، الشعب بيطالب برفع أسعار الشاي في التلاجة.",
+      "category": "royal",
+      "enabled": true,
+      "sound_id": null
+    },
+    {
+      "id": "royal_013",
+      "text": "إعلان رسمي: مش مسموح تقعد أكتر من كده النهارده.",
+      "category": "royal",
+      "enabled": true,
+      "sound_id": null
+    },
+    {
+      "id": "royal_014",
+      "text": "يا حضرة صاحب المعالي، الكرسي مش من ضمن الميراث.",
+      "category": "royal",
+      "enabled": true,
+      "sound_id": null
+    },
+    {
+      "id": "royal_015",
+      "text": "كبير خدمك بيقول الشاي جاهز، قوم اقعد معلّي.",
+      "category": "royal",
+      "enabled": true,
+      "sound_id": null
+    },
+    {
+      "id": "royal_016",
+      "text": "الملك قال: كفاية شغل، قوم اتفسح.",
+      "category": "royal",
+      "enabled": true,
+      "sound_id": null
+    },
+    {
+      "id": "question_001",
+      "text": "أنت بتعمل إيه أصلًا؟",
+      "category": "questions",
+      "enabled": true,
+      "sound_id": null
+    },
+    {
+      "id": "question_002",
+      "text": "هو الكرسي خاطبك؟",
+      "category": "questions",
+      "enabled": true,
+      "sound_id": null
+    },
+    {
+      "id": "question_003",
+      "text": "مين زعلك يا نجم؟",
+      "category": "questions",
+      "enabled": true,
+      "sound_id": null
+    },
+    {
+      "id": "question_004",
+      "text": "أنت محتاج إجازة من نفسك؟",
+      "category": "questions",
+      "enabled": true,
+      "sound_id": null
+    },
+    {
+      "id": "question_005",
+      "text": "هو أنت لسه صاحي ليه؟",
+      "category": "questions",
+      "enabled": true,
+      "sound_id": null
+    },
+    {
+      "id": "question_006",
+      "text": "أنت فاكر إن الشاشة هتعملك شهادة تقدير؟",
+      "category": "questions",
+      "enabled": true,
+      "sound_id": null
+    },
+    {
+      "id": "question_007",
+      "text": "بقالك كام ساعة على الحال ده؟",
+      "category": "questions",
+      "enabled": true,
+      "sound_id": null
+    },
+    {
+      "id": "question_008",
+      "text": "هو التاب اللي فتحته من ساعة ده كان مهم؟",
+      "category": "questions",
+      "enabled": true,
+      "sound_id": null
+    },
+    {
+      "id": "question_009",
+      "text": "أنت مبسوط كده؟ بجد؟",
+      "category": "questions",
+      "enabled": true,
+      "sound_id": null
+    },
+    {
+      "id": "question_010",
+      "text": "هو حد قالك إنك لازم تخلص النهارده؟",
+      "category": "questions",
+      "enabled": true,
+      "sound_id": null
+    },
+    {
+      "id": "question_011",
+      "text": "بقالك قد إيه مشربتش ميّة؟",
+      "category": "questions",
+      "enabled": true,
+      "sound_id": null
+    },
+    {
+      "id": "question_012",
+      "text": "آخر مرة قعدت من غير موبايل كانت امتى؟",
+      "category": "questions",
+      "enabled": true,
+      "sound_id": null
+    },
+    {
+      "id": "question_013",
+      "text": "أنت بتشتغل عشان تعيش، ولا عايش عشان تشتغل؟",
+      "category": "questions",
+      "enabled": true,
+      "sound_id": null
+    },
+    {
+      "id": "question_014",
+      "text": "هو أنت مين أصلًا، وفي إيه؟",
+      "category": "questions",
+      "enabled": true,
+      "sound_id": null
+    },
+    {
+      "id": "question_015",
+      "text": "أنت صاحي بقالك كام ساعة يا بطل؟",
+      "category": "questions",
+      "enabled": true,
+      "sound_id": null
+    },
+    {
+      "id": "question_016",
+      "text": "هو ده فعلًا اللي نفسك تعمله في حياتك؟",
+      "category": "questions",
+      "enabled": true,
+      "sound_id": null
+    },
+    {
+      "id": "nonsense_001",
+      "text": "معلومة مهمة: البطاطس ملهاش ذنب.",
+      "category": "nonsense",
+      "enabled": true,
+      "sound_id": null
+    },
+    {
+      "id": "nonsense_002",
+      "text": "الكمبيوتر بيشتغل وأنت بتتفرج عليه.",
+      "category": "nonsense",
+      "enabled": true,
+      "sound_id": null
+    },
+    {
+      "id": "nonsense_003",
+      "text": "متنساش إنك مش معالج Intel.",
+      "category": "nonsense",
+      "enabled": true,
+      "sound_id": null
+    },
+    {
+      "id": "nonsense_004",
+      "text": "افتكر إنك مش هتاخد الكمبيوتر معاك القبر.",
+      "category": "nonsense",
+      "enabled": true,
+      "sound_id": null
+    },
+    {
+      "id": "nonsense_005",
+      "text": "النملة أقوى منك نسبيًا، على الأقل فكر في ده.",
+      "category": "nonsense",
+      "enabled": true,
+      "sound_id": null
+    },
+    {
+      "id": "nonsense_006",
+      "text": "الحمامة اللي فوق السطوح دي شايفة كل حاجة.",
+      "category": "nonsense",
+      "enabled": true,
+      "sound_id": null
+    },
+    {
+      "id": "nonsense_007",
+      "text": "لو الكرسي كان بيتكلم كان قلك قوم.",
+      "category": "nonsense",
+      "enabled": true,
+      "sound_id": null
+    },
+    {
+      "id": "nonsense_008",
+      "text": "في ناس بتفتح التلاجة وتقفلها وهي مش عايزة حاجة، أنت منهم.",
+      "category": "nonsense",
+      "enabled": true,
+      "sound_id": null
+    },
+    {
+      "id": "nonsense_009",
+      "text": "الميّة بتتبخر عند 100 درجة، وأنت بتتبخر من غيرها.",
+      "category": "nonsense",
+      "enabled": true,
+      "sound_id": null
+    },
+    {
+      "id": "nonsense_010",
+      "text": "في بلاد كتير النت مقطوع فيها، وأنت بتضيعه هنا.",
+      "category": "nonsense",
+      "enabled": true,
+      "sound_id": null
+    },
+    {
+      "id": "nonsense_011",
+      "text": "الفيل مبيشربش قهوة، وأنت محتاج تشرب عشان تكمّل.",
+      "category": "nonsense",
+      "enabled": true,
+      "sound_id": null
+    },
+    {
+      "id": "nonsense_012",
+      "text": "كل حاجة في الدنيا ليها سبب، إلا التاب التالت اللي فتحته ده.",
+      "category": "nonsense",
+      "enabled": true,
+      "sound_id": null
+    },
+    {
+      "id": "nonsense_013",
+      "text": "الخيار أحلى من الشوكولاتة، دي معلومة غلط بس حبيت أقولها.",
+      "category": "nonsense",
+      "enabled": true,
+      "sound_id": null
+    },
+    {
+      "id": "nonsense_014",
+      "text": "الحصان بينام واقف، وأنت مش قادر تقوم من الكرسي.",
+      "category": "nonsense",
+      "enabled": true,
+      "sound_id": null
+    },
+    {
+      "id": "nonsense_015",
+      "text": "لو مسكت الهوا بإيدك هتخسر، زي ما هتخسر وقتك في التاب ده.",
+      "category": "nonsense",
+      "enabled": true,
+      "sound_id": null
+    },
+    {
+      "id": "nonsense_016",
+      "text": "عدد شعر راسك أقل من عدد التابات اللي فتحتها النهارده.",
+      "category": "nonsense",
+      "enabled": true,
+      "sound_id": null
+    },
+    {
+      "id": "nonsense_017",
+      "text": "متقلقش، الشمس هتطلع بكرة عادي من غير مساعدتك.",
+      "category": "nonsense",
+      "enabled": true,
+      "sound_id": null
+    },
+    {
+      "id": "adult_001",
+      "text": "ما تقوم تتفرج على حاجة تفرحك يا ملك بدل القعدة دي.",
+      "category": "adult",
+      "enabled": true,
+      "sound_id": null
+    },
+    {
+      "id": "adult_002",
+      "text": "قوم فك عن نفسك شوية، القعدة دي مش هتجيب نتيجة.",
+      "category": "adult",
+      "enabled": true,
+      "sound_id": null
+    },
+    {
+      "id": "adult_003",
+      "text": "يا عم أنت محتاج تفصل دماغك شوية.",
+      "category": "adult",
+      "enabled": true,
+      "sound_id": null
+    },
+    {
+      "id": "adult_004",
+      "text": "الشغل لو حبك كان ريحك، قوم بص على حاجة تانية.",
+      "category": "adult",
+      "enabled": true,
+      "sound_id": null
+    },
+    {
+      "id": "adult_005",
+      "text": "متقوليش النت فصل، أنت قاصد تقعد لوحدك.",
+      "category": "adult",
+      "enabled": true,
+      "sound_id": null
+    },
+    {
+      "id": "adult_006",
+      "text": "قوم اعمل دش، سخن أو بارد، المهم تفوق.",
+      "category": "adult",
+      "enabled": true,
+      "sound_id": null
+    },
+    {
+      "id": "adult_007",
+      "text": "بقالك قد إيه قاعد لوحدك ومش بتعمل حاجة؟",
+      "category": "adult",
+      "enabled": true,
+      "sound_id": null
+    },
+    {
+      "id": "adult_008",
+      "text": "الليلة ليلتك يا فندم، بس اقفل اللاب توب الأول.",
+      "category": "adult",
+      "enabled": true,
+      "sound_id": null
+    },
+    {
+      "id": "adult_009",
+      "text": "متفتحش تاريخ المتصفح قدام حد، ومتقولش النهارده مش وقته.",
+      "category": "adult",
+      "enabled": true,
+      "sound_id": null
+    },
+    {
+      "id": "adult_010",
+      "text": "قوم انده على اللي نفسك فيه، أنا مش مسؤوليتي.",
+      "category": "adult",
+      "enabled": true,
+      "sound_id": null
+    },
+    {
+      "id": "adult_011",
+      "text": "سيبك من الشغل، الحاجة الحلوة مستنياك في أوضة تانية.",
+      "category": "adult",
+      "enabled": true,
+      "sound_id": null
+    },
+    {
+      "id": "adult_012",
+      "text": "أنت محتاج ليلة مفيهاش لاب توب، ومش هسألك ليه.",
+      "category": "adult",
+      "enabled": true,
+      "sound_id": null
+    },
+    {
+      "id": "adult_013",
+      "text": "الصورة اللي في دماغك دي مش هتتحقق على الكرسي ده.",
+      "category": "adult",
+      "enabled": true,
+      "sound_id": null
+    },
+    {
+      "id": "adult_014",
+      "text": "قوم فك الحزام… قصدي اقفل التاب واقعد براحتك.",
+      "category": "adult",
+      "enabled": true,
+      "sound_id": null
+    },
+    {
+      "id": "adult_015",
+      "text": "لو عايز تدلع نفسك، متقوليش لحد، أنا مش عايز تفاصيل.",
+      "category": "adult",
+      "enabled": true,
+      "sound_id": null
+    },
+    {
+      "id": "adult_016",
+      "text": "أنت قاعد لوحدك وحابب تاخد وقتك مع نفسك، متفهمكش غلط.",
+      "category": "adult",
+      "enabled": true,
+      "sound_id": null
+    },
+    {
+      "id": "night_001",
+      "text": "يا ملك، كفاية لحد كده.",
+      "category": "night_sleep",
+      "enabled": true,
+      "sound_id": null
+    },
+    {
+      "id": "night_002",
+      "text": "الكمبيوتر مش هيهرب، نام.",
+      "category": "night_sleep",
+      "enabled": true,
+      "sound_id": null
+    },
+    {
+      "id": "night_003",
+      "text": "عينك تعبت، ارحمها شوية.",
+      "category": "night_sleep",
+      "enabled": true,
+      "sound_id": null
+    },
+    {
+      "id": "night_004",
+      "text": "روح نام بدل ما تصحى تلعن اليوم.",
+      "category": "night_sleep",
+      "enabled": true,
+      "sound_id": null
+    },
+    {
+      "id": "night_005",
+      "text": "الليل اتأخر خالص، اقفل كل حاجة ونم.",
+      "category": "night_sleep",
+      "enabled": true,
+      "sound_id": null
+    },
+    {
+      "id": "night_006",
+      "text": "النوم مش عيب، العيب تسهر لحد الفجر على فيديوهات.",
+      "category": "night_sleep",
+      "enabled": true,
+      "sound_id": null
+    },
+    {
+      "id": "night_007",
+      "text": "قوم اغسل سنانك ونام، الصحاب قفلوا من زمان.",
+      "category": "night_sleep",
+      "enabled": true,
+      "sound_id": null
+    },
+    {
+      "id": "night_008",
+      "text": "الساعة بقت واحدة، أنت بتعمل إيه لسه؟",
+      "category": "night_sleep",
+      "enabled": true,
+      "sound_id": null
+    },
+    {
+      "id": "night_009",
+      "text": "لو قعدت تاني هتصحى مكسر، اعرفها ومتزعلش.",
+      "category": "night_sleep",
+      "enabled": true,
+      "sound_id": null
+    },
+    {
+      "id": "night_010",
+      "text": "الوسادة بتنده عليك، متخليهاش تستنى.",
+      "category": "night_sleep",
+      "enabled": true,
+      "sound_id": null
+    },
+    {
+      "id": "night_011",
+      "text": "النهارده خلص وانتهى، روح نام بقى.",
+      "category": "night_sleep",
+      "enabled": true,
+      "sound_id": null
+    },
+    {
+      "id": "night_012",
+      "text": "ضهرك هيدعيك، قوم على السرير.",
+      "category": "night_sleep",
+      "enabled": true,
+      "sound_id": null
+    },
+    {
+      "id": "night_013",
+      "text": "مفيش حاجة تستاهل تسهر عشانها، ولا حتى التاب ده.",
+      "category": "night_sleep",
+      "enabled": true,
+      "sound_id": null
+    },
+    {
+      "id": "night_014",
+      "text": "النوم متأخر مش هيجيبلك السعادة، هيجيبلك كرش.",
+      "category": "night_sleep",
+      "enabled": true,
+      "sound_id": null
+    },
+    {
+      "id": "night_015",
+      "text": "اقفل اللاب وافصل الشاحن، كفاية لحد هنا.",
+      "category": "night_sleep",
+      "enabled": true,
+      "sound_id": null
+    },
+    {
+      "id": "night_016",
+      "text": "الحلم أحلى من السهر، ثق فيا ونام.",
+      "category": "night_sleep",
+      "enabled": true,
+      "sound_id": null
+    }
+  ]
+}
